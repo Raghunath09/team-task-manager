@@ -4,7 +4,7 @@
   "description": "Team Task Manager Backend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node server-railway-complete.js",
     "dev": "nodemon server.js"
   },
   "dependencies": {
