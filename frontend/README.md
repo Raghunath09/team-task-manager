@@ -1,16 +1,70 @@
-# React + Vite
+# Team Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack team task management application with role-based access control, JWT authentication, and real-time task tracking.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** https://team-task-manager-mu-seven.vercel.app
+- **Backend API:** https://team-task-manager.up.railway.app
 
-## React Compiler
+## 📋 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Authentication
+- User registration with email & password
+- JWT-based authentication
+- Password hashing with bcrypt
+- Role-based access control (Admin & Member)
 
-## Expanding the ESLint configuration
+### Admin Features
+- Create and manage projects
+- Create and assign tasks to team members
+- Edit and delete any task
+- View all projects and tasks
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Member Features
+- View assigned projects
+- Update own task status
+- View dashboard statistics
+
+### Dashboard
+- Total tasks count
+- Completed tasks
+- In-progress tasks
+- Overdue tasks
+- Task completion rate
+
+### Project Management
+- Create projects with name and description
+- Track project status (active, completed, on-hold)
+- View project-wise task counts
+
+### Task Management
+- Create tasks with title, description, due date, priority
+- Assign tasks to team members
+- Update task status (pending, in-progress, completed)
+- Priority levels (low, medium, high)
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Tailwind CSS
+- Axios
+- React Router DOM
+- React Hot Toast
+- Vite
+
+### Backend
+- Node.js
+- Express.js
+- Sequelize ORM
+- MySQL
+- JWT
+- bcryptjs
+
+### Deployment
+- Frontend: Vercel
+- Backend: Railway
+- Database: Railway MySQL
+
+## 📁 Project Structure
